@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>贪吃蛇游戏 - 网页版</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 登录页面 -->
+    <div id="loginPage" class="page">
+        <div class="login-container">
+            <h1 class="title">🐍 贪吃蛇游戏</h1>
+            <div class="status-indicator" id="serverStatus">
+                <span class="status-dot"></span>
+                <span class="status-text">检查服务器...</span>
+            </div>
+            
+            <div class="card login-card">
+                <div class="input-group">
+                    <label>👤 用户名</label>
+                    <input type="text" id="username" placeholder="请输入用户名" maxlength="12">
+                </div>
+                
+                <button class="btn btn-primary" onclick="startGame()">
+                    🎮 开始游戏
+                </button>
+                <button class="btn btn-purple" onclick="showLeaderboard()">
+                    🏆 查看排行榜
+                </button>
+                <button class="btn btn-gray" onclick="startOffline()">
+                    📴 离线模式
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 排行榜页面 -->
+    <div id="leaderboardPage" class="page hidden">
+        <div class="leaderboard-container">
+            <h1 class="title">🏆 排行榜</h1>
+            <div class="card leaderboard-card">
+                <div class="leaderboard-header">
+                    <span>排名</span>
+                    <span>玩家</span>
+                    <span>分数</span>
+                </div>
+                <div id="leaderboardList" class="leaderboard-list">
+                    <!-- 排行榜数据将在这里动态加载 -->
+                </div>
+            </div>
+            <button class="btn btn-primary" onclick="backToLogin()">
+                ← 返回
+            </button>
+        </div>
+    </div>
+
+    <!-- 游戏设置页面 -->
+    <div id="settingsPage" class="page hidden">
+        <div class="settings-container">
+            <h1 class="title">游戏设置</h1>
+            
+            <div class="card settings-card">
+                <h2>🎮 选择游戏模式</h2>
+                <div class="mode-buttons">
+                    <button class="btn btn-mode active" data-mode="classic" onclick="selectMode('classic')">
+                        经典模式
+                        <small>经典贪吃蛇玩法</small>
+                    </button>
+                    <button class="btn btn-mode" data-mode="speed" onclick="selectMode('speed')">
+                        竞速模式
+                        <small>限时挑战60秒</small>
+                    </button>
+                    <button class="btn btn-mode" data-mode="survival" onclick="selectMode('survival')">
+                        生存模式
+                        <small>无尽模式</small>
+                    </button>
+                    <button class="btn btn-mode" data-mode="boss" onclick="selectMode('boss')">
+                        Boss模式
+                        <small>每20分出现Boss</small>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="card settings-card">
+                <h2>⚡ 选择难度</h2>
+                <div class="difficulty-buttons">
+                    <button class="btn btn-difficulty active" data-difficulty="简单" onclick="selectDifficulty('简单')">
+                        简单
+                        <small>速度: 10</small>
+                    </button>
+                    <button class="btn btn-difficulty" data-difficulty="中等" onclick="selectDifficulty('中等')">
+                        中等
+                        <small>速度: 15</small>
+                    </button>
+                    <button class="btn btn-difficulty" data-difficulty="困难" onclick="selectDifficulty('困难')">
+                        困难
+                        <small>速度: 20</small>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="card settings-card">
+                <h2>🎨 选择皮肤</h2>
+                <div class="skin-buttons">
+                    <button class="btn btn-skin active" data-skin="classic" onclick="selectSkin('classic')">
+                        经典
+                    </button>
+                    <button class="btn btn-skin" data-skin="striped" onclick="selectSkin('striped')">
+                        条纹
+                    </button>
+                    <button class="btn btn-skin" data-skin="gradient" onclick="selectSkin('gradient')">
+                        渐变
+                    </button>
+                    <button class="btn btn-skin" data-skin="neon" onclick="selectSkin('neon')">
+                        霓虹
+                    </button>
+                    <button class="btn btn-skin" data-skin="rainbow" onclick="selectSkin('rainbow')">
+                        彩虹
+                    </button>
+                    <button class="btn btn-skin" data-skin="galaxy" onclick="selectSkin('galaxy')">
+                        星空
+                    </button>
+                </div>
+            </div>
+            
+            <button class="btn btn-success" onclick="enterGame()">
+                进入游戏 →
+            </button>
+        </div>
+    </div>
+
+    <!-- 游戏页面 -->
+    <div id="gamePage" class="page hidden">
+        <div class="game-container">
+            <div class="game-header">
+                <div class="game-info">
+                    <span id="modeDisplay">模式: 经典模式</span>
+                    <span id="difficultyDisplay">难度: 中等</span>
+                    <span id="statsDisplay">击杀: 0 | 道具: 0 | 时间: 0s</span>
+                </div>
+                <div class="score-display">
+                    <span>得分: <strong id="scoreDisplay">0</strong></span>
+                    <span>最高分: <strong id="highScoreDisplay">0</strong></span>
+                </div>
+            </div>
+            
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+            
+            <div class="game-controls">
+                <div class="control-buttons">
+                    <button class="btn btn-small" onclick="togglePause()">⏸️ 暂停</button>
+                    <button class="btn btn-small btn-gray" onclick="backToMenu()">🏠 主菜单</button>
+                </div>
+                <div class="instructions">
+                    使用方向键 ↑ ↓ ← → 控制蛇的移动
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 游戏结束弹窗 -->
+    <div id="gameOverModal" class="modal hidden">
+        <div class="modal-content">
+            <h2>游戏结束!</h2>
+            <p>最终得分: <strong id="finalScore">0</strong></p>
+            <div class="modal-buttons">
+                <button class="btn btn-primary" onclick="restartGame()">
+                    🔄 重新开始
+                </button>
+                <button class="btn btn-purple" onclick="backToMenu()">
+                    🏠 返回主菜单
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 成就通知 -->
+    <div id="achievementNotification" class="achievement-notification hidden">
+        <div class="achievement-content">
+            <span class="achievement-icon">🏆</span>
+            <div class="achievement-text">
+                <div class="achievement-title">成就解锁!</div>
+                <div class="achievement-name" id="achievementName">成就名称</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+    <script src="effects.js"></script>
+</body>
+</html>

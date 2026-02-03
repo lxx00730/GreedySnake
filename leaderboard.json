@@ -1,0 +1,702 @@
+[
+  {
+    "username": "lxx0730",
+    "score": 71,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:40:45.767Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 65,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:47:50.731Z"
+  },
+  {
+    "username": "twp",
+    "score": 60,
+    "game_mode": "survival",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:12:35.461Z"
+  },
+  {
+    "username": "twp",
+    "score": 51,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:17:23.092Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 50,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:54:32.666Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 49,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T01:03:03.800Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 45,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:57:07.143Z"
+  },
+  {
+    "username": "twp",
+    "score": 43,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:15:27.977Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 37,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:27:26.876Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 33,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:35:27.920Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 32,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:51:20.835Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 30,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:47:09.152Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 28,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T08:43:40.205Z"
+  },
+  {
+    "username": "tep",
+    "score": 28,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:24:03.972Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 28,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T09:10:40.001Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 27,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:50:38.130Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 26,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:44:13.433Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 24,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:19:02.686Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 24,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:43:25.250Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 24,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T03:43:38.021Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 23,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:52:08.332Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 23,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T06:55:20.671Z"
+  },
+  {
+    "username": "twp",
+    "score": 21,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:14:17.594Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 21,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:28:20.095Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 21,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:47:38.919Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 20,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:26:07.234Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 20,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:32:37.595Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 20,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:07:59.002Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 19,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:05:03.755Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 18,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:49:32.998Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 17,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:32:46.160Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 17,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:05:56.272Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 16,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T08:52:40.018Z"
+  },
+  {
+    "username": "twp",
+    "score": 15,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:13:18.594Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 15,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:28:24.748Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 15,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:33:47.640Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 15,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T09:09:58.121Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 15,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T03:54:33.181Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 15,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T08:01:42.666Z"
+  },
+  {
+    "username": "txwm",
+    "score": 14,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-02-02T00:54:16.766Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 14,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:38:20.386Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 14,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:22:53.077Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "boss",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T08:53:47.668Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:14:54.666Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:28:48.926Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:40:32.609Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:41:03.438Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:03:48.373Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "survival",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:43:12.632Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T09:09:46.586Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 13,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:35:24.380Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 12,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:06:17.540Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 12,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:56:02.977Z"
+  },
+  {
+    "username": "tep",
+    "score": 11,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:23:04.655Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 11,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:39:07.202Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 11,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:22:45.288Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 11,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T08:02:28.831Z"
+  },
+  {
+    "username": "tep",
+    "score": 10,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:23:25.542Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 10,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:15:22.580Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 10,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:38:52.520Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 10,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T03:42:45.889Z"
+  },
+  {
+    "username": "嘻嘻哈哈哈",
+    "score": 9,
+    "game_mode": "survival",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T09:01:25.683Z"
+  },
+  {
+    "username": "twp",
+    "score": 9,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:13:45.190Z"
+  },
+  {
+    "username": "twp",
+    "score": 9,
+    "game_mode": "boss",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:14:34.510Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 8,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:03:38.970Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 8,
+    "game_mode": "survival",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:01:11.343Z"
+  },
+  {
+    "username": "倾盆大雨",
+    "score": 7,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:04:18.847Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 7,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:04:57.672Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 7,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:04:11.921Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 6,
+    "game_mode": "survival",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T08:45:14.196Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 6,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:32:17.055Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 6,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T08:00:51.257Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 6,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T09:09:13.753Z"
+  },
+  {
+    "username": "倾盆大雨",
+    "score": 5,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-01-30T09:03:28.896Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 5,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:45:58.823Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 5,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:03:16.154Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 5,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:23:29.404Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 4,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:24:51.100Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 4,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:05:28.869Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 4,
+    "game_mode": "survival",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:43:28.552Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 4,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:23:16.188Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 4,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:47:22.424Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T08:45:30.592Z"
+  },
+  {
+    "username": "tep",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-01-30T09:22:40.918Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T01:27:45.212Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:20:00.442Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:51:29.512Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T09:09:22.838Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:22:21.255Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:23:01.604Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 3,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-03T07:29:43.650Z"
+  },
+  {
+    "username": "txwm",
+    "score": 2,
+    "game_mode": "classic",
+    "difficulty": "中等",
+    "timestamp": "2026-02-02T01:00:31.427Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:19:27.886Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "classic",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T02:25:25.388Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:05:12.068Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:12:29.334Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:14:24.550Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:23:18.462Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:32:04.159Z"
+  },
+  {
+    "username": "lxx0730",
+    "score": 2,
+    "game_mode": "speed",
+    "difficulty": "简单",
+    "timestamp": "2026-02-02T07:32:53.820Z"
+  }
+]

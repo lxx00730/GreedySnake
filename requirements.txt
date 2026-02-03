@@ -1,0 +1,11 @@
+# 贪吃蛇游戏 - Web版依赖
+
+# Web框架
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# 数据验证
+pydantic>=1.10.0
+
+# HTTP客户端
+requests>=2.31.0
